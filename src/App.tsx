@@ -23,9 +23,7 @@ function App() {
         </button>
         <p>feature 1 code</p>
       </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <p className="read-the-docs">this is a hotfix on prod</p>
     </>
   );
 }
